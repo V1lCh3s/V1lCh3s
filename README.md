@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 Administrador de sistemas en transición hacia la ciberseguridad.  
 Aprendo rápido, disfruto los nuevos retos y me apasiona proteger infraestructuras y datos.
 
-![Cybersecurity](https://raw.githubusercontent.com/<usuario>/<repo>/main/cybersecurity-banner.png)
-
 ### 🛡️ Intereses
 - Ciberseguridad defensiva
 - Gestión de sistemas Linux y Windows
